@@ -1,0 +1,30 @@
+body {
+  background-color: #1e1e2f;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #5a4bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#password {
+  margin-top: 15px;
+  font-weight: bold;
+}
